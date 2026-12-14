@@ -1,0 +1,10 @@
+/data/
+/node_modules/
+.env*
+*.sqlite*
+*.log
+*.zip
+/public/wechat.png
+/public/alipay.png
+.DS_Store
+Thumbs.db
